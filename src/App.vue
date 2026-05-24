@@ -175,7 +175,7 @@ onMounted(() => {
 <template>
   <main class="min-h-screen bg-[#f7f7f4]">
     <header class="border-b border-zinc-200 bg-white">
-      <div class="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-5 sm:px-6 lg:flex-row lg:items-center lg:justify-between">
+      <div class="mx-auto flex max-w-[92rem] flex-col gap-4 px-3 py-5 sm:px-4 lg:flex-row lg:items-center lg:justify-between">
         <div>
           <h1 class="text-2xl font-semibold tracking-normal text-zinc-950">Bumblebee Visualizer</h1>
           <p class="mt-1 text-sm text-zinc-600">Run-first inventory review for Bumblebee NDJSON output.</p>
@@ -200,7 +200,7 @@ onMounted(() => {
       </div>
     </header>
 
-    <div class="mx-auto grid max-w-7xl gap-4 px-4 py-4 sm:px-6 lg:grid-cols-[380px_1fr]">
+    <div class="mx-auto grid max-w-[92rem] gap-3 px-3 py-4 sm:px-4 lg:grid-cols-[360px_1fr]">
       <aside class="min-w-0 border border-zinc-200 bg-white">
         <div class="flex items-center justify-between border-b border-zinc-200 px-4 py-3">
           <div class="flex items-center gap-2">

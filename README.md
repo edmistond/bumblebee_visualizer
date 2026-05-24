@@ -8,6 +8,7 @@ The app is run-first: the main page lists `scan_summary` records, then each run 
 
 - Node.js with npm 11.10.0 or newer
 - `sfw` for npm commands
+  - This is the free Socket Firewall to mitigate against supply-chain attacks. Please [see their documentation](https://docs.socket.dev/docs/socket-firewall-free) for more details.
 - Bumblebee, if you want to generate fresh inventory data
 
 This repo includes an `.npmrc` with `min-release-age=7`, so dependency installs intentionally avoid packages released in the last seven days.
